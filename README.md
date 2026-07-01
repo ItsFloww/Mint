@@ -18,7 +18,7 @@ Mint Bank is a simple desktop banking application built with Java Swing. It allo
 ## Purpose of the website
 The purpose of this project is to demonstrate object-oriented programming and GUI development in Java. It is designed as a beginner-friendly banking system example for learning and educational use.
 
-## Tech Stack
+## Tech Stacks
 - Java
 - Java Swing
 - JDK
