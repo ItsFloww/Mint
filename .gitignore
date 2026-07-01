@@ -1,0 +1,13 @@
+out/
+*.class
+*.log
+*.tmp
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+node_modules/
+/.vscode/
+assets/*.db
+secret-*.txt
